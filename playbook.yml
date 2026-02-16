@@ -1,7 +1,7 @@
 - hosts: all
   become: yes
   tasks:
-    - name: Instalacao Do Git
+    - name: Instalacao Do Git host Control
       ansible.builtin.apt:
         name: git
         state: present
